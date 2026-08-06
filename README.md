@@ -6,10 +6,8 @@ Electronics & Instrumentation Engineering Student at NIT Agartala.
 
 - 🎓 B.Tech EIE
 - 📊 Google Data Analytics Professional Certificate
-- 💻 Web Developer
-- 🐍 Python Programmer
 - ⚡ Electronics Enthusiast
-- 🌱 Currently learning JavaScript and Data Analytics
+- 🌱 Currently Exploring Data Analytics
 
 ## Tech Stack
 
@@ -27,6 +25,6 @@ Git • GitHub • Arduino IDE
 
 ## Connect
 
-LinkedIn
+LinkedIn https://www.linkedin.com/in/saikat-sarkar1853/
 
-Email
+Email  saikatsarkar1853@gmail.com
