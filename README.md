@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Saikat Sarkar 👋
 
-<!--
-**Saikat1853/Saikat1853** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Instrumentation Engineering Student at NIT Agartala.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech EIE
+- 📊 Google Data Analytics Professional Certificate
+- 💻 Web Developer
+- 🐍 Python Programmer
+- ⚡ Electronics Enthusiast
+- 🌱 Currently learning JavaScript and Data Analytics
+
+## Tech Stack
+
+C • C++ • Python
+
+HTML • CSS • JavaScript
+
+SQL • Tableau • BigQuery
+
+Git • GitHub • Arduino IDE
+
+## Portfolio
+
+🌐 https://saikat1853.github.io/Portfolio/
+
+## Connect
+
+LinkedIn
+
+Email
