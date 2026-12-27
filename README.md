@@ -21,10 +21,10 @@ Git • GitHub • Arduino IDE
 
 ## Portfolio
 
-🌐 https://saikat1853.github.io/Portfolio/
+🌐 https://saikatsarkar.com
 
 ## Connect
 
 LinkedIn https://www.linkedin.com/in/saikat-sarkar1853/
 
-Email  saikatsarkar1853@gmail.com
+Email  hello@saikatsarkar.com
